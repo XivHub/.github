@@ -1,4 +1,4 @@
-# XIV Hub
+# XivHub
 
 Final Fantasy XIV tools and plugins. Home base is [xivhub.net](https://xivhub.net).
 
